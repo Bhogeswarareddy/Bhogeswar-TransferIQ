@@ -1,0 +1,13 @@
+﻿pandas==2.2.2
+numpy==1.26.4
+pyarrow
+fastparquet
+statsbombpy==1.12.1
+requests
+beautifulsoup4
+lxml
+tweepy==4.14.0
+praw==7.7.1
+vaderSentiment==3.3.2
+python-dotenv
+rapidfuzz==3.9.6
